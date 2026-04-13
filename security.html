@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security & Compliance — Maviv</title>
+  <meta name="description" content="Maviv is being built carefully, in private, with the discipline that handling other people's money requires. Here's our approach to security and compliance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="flex items-center justify-between px-16 py-7 max-w-[1440px] mx-auto">
+    <a href="/" class="flex items-center gap-2.5">
+      <div class="w-8 h-8 rounded-[9px] bg-[var(--em)] flex items-center justify-center">
+        <svg width="16" height="16" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z"/></svg>
+      </div>
+      <span class="text-lg font-bold tracking-tight">Maviv</span>
+    </a>
+    <div class="flex items-center gap-9 text-[13px] font-medium text-[var(--ink-60)]">
+      <a href="/">Product</a>
+      <a href="/about.html">Company</a>
+      <a href="/security.html" class="text-[var(--ink)] font-bold">Security</a>
+      <a href="mailto:hello@maviv.co">Contact</a>
+    </div>
+    <a href="/#waitlist" class="btn-primary !py-3 !px-5 !text-[13px]">Join the waitlist <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+  </nav>
+  <hr class="border-t border-[var(--ink-08)]" />
+
+  <!-- HERO -->
+  <section class="px-16 py-24 text-center">
+    <p class="label">SECURITY · COMPLIANCE</p>
+    <h1 class="serif text-[64px] leading-[1.05] tracking-tight max-w-[1080px] mx-auto mt-6">Designed around US banking regulation from day one.</h1>
+    <p class="text-[17px] text-[var(--ink-60)] leading-[1.55] max-w-[680px] mx-auto mt-9">
+      Maviv is being built carefully, in private, with the discipline that handling other people's money requires. Here's exactly how we think about security and compliance — for our customers and for the partners who help us serve them.
+    </p>
+  </section>
+
+  <!-- SECTIONS -->
+  <section class="px-16 py-24 bg-[var(--surface-alt)] text-center">
+    <p class="label">01 · BANKING PARTNER</p>
+    <h2 class="serif text-[42px] leading-[1.1] tracking-tight max-w-[880px] mx-auto mt-6">Customer deposits sit at a real bank.</h2>
+    <div class="max-w-[680px] mx-auto mt-12 space-y-6 text-left">
+      <p class="text-[16px] leading-[1.65]">Maviv is a financial technology company, not a bank. The accounts our customers will hold, the deposits they make, and the FDIC insurance they'll rely on all sit at our partner bank — a chartered, regulated, FDIC-member depository institution operating under direct federal supervision.</p>
+      <p class="text-[16px] leading-[1.65]">This isn't a workaround or a creative interpretation of the rules. It's the standard architecture for modern US digital banking, and it's the architecture that gives our customers exactly the same FDIC protection they'd get at a traditional bank. The partner bank handles deposit operations, holds the funds, sets the program parameters, and supervises every aspect of how Maviv handles customer money.</p>
+      <p class="text-[16px] leading-[1.65]">Maviv is currently in the process of finalizing this banking relationship. The disclosures on every customer-facing surface will identify our partner bank by name from the day we open accounts.</p>
+    </div>
+  </section>
+
+  <section class="px-16 py-24 text-center">
+    <p class="label">02 · IDENTITY & ONBOARDING</p>
+    <h2 class="serif text-[42px] leading-[1.1] tracking-tight max-w-[880px] mx-auto mt-6">We know who our customers are.</h2>
+    <div class="max-w-[680px] mx-auto mt-12 space-y-6 text-left">
+      <p class="text-[16px] leading-[1.65]">Every Maviv account opens with full Customer Identification Program verification — government-issued ID, name, date of birth, address, and Social Security number — checked against the data sources our partner bank's CIP relies on. Identity documents are validated, not just collected. We use device intelligence and behavioral signals to catch synthetic identities and account takeover attempts at the door.</p>
+      <p class="text-[16px] leading-[1.65]">Customer due diligence doesn't stop at onboarding. We re-verify when the customer's profile changes meaningfully, when their behavior diverges from their stated profile, and on a periodic schedule aligned with our partner bank's customer due diligence program.</p>
+      <p class="text-[16px] leading-[1.65]">OFAC screening runs at onboarding and on every transaction. Sanctions hits are blocked, not flagged for later review. Maviv operates exclusively in the United States and serves only US-based customers — there is no international onboarding path and no plan to add one.</p>
+    </div>
+  </section>
+
+  <section class="px-16 py-24 bg-[var(--surface-alt)] text-center">
+    <p class="label">03 · MONEY IN MOTION</p>
+    <h2 class="serif text-[42px] leading-[1.1] tracking-tight max-w-[880px] mx-auto mt-6">Every transaction, watched in real time.</h2>
+    <div class="max-w-[680px] mx-auto mt-12 space-y-6 text-left">
+      <p class="text-[16px] leading-[1.65]">Maviv runs real-time transaction monitoring on every authorization, transfer, and ACH movement on the platform. Suspicious activity gets flagged automatically and reviewed by a trained operations team aligned with our partner bank's BSA and AML program. SARs are filed when the rules require it.</p>
+      <p class="text-[16px] leading-[1.65]">Card fraud is its own discipline. Every card authorization runs through a fraud scoring engine that looks at device, velocity, geography, MCC, amount, and customer history. High-risk transactions are blocked or step-up-authenticated in real time. Customers can freeze their cards instantly from the app — and have always been able to.</p>
+      <p class="text-[16px] leading-[1.65]">When something does go wrong — and it will, eventually, in any banking program — Maviv handles disputes under Regulation E timelines. Provisional credit, investigation, and resolution within the windows the rule requires. Customers know what to expect because we put it in writing, in the account agreement, in plain English.</p>
+    </div>
+  </section>
+
+  <section class="px-16 py-24 text-center">
+    <p class="label">04 · INFRASTRUCTURE</p>
+    <h2 class="serif text-[42px] leading-[1.1] tracking-tight max-w-[880px] mx-auto mt-6">Boring infrastructure, done right.</h2>
+    <div class="max-w-[680px] mx-auto mt-12 space-y-6 text-left">
+      <p class="text-[16px] leading-[1.65]">Maviv is being built on cloud infrastructure that holds the same certifications our partner bank requires. Encryption at rest with AES-256, encryption in transit with TLS 1.3, key management through hardware security modules, secrets segregated from application code, audit logs on every access. None of this is innovative — it's table stakes, and that's the point.</p>
+      <p class="text-[16px] leading-[1.65]">Access to production systems is strictly controlled, logged, and reviewed. Customer PII access is a managed privilege, not a default. We're building toward SOC 2 Type II from the start because that's the standard the institutions we serve will expect, and because it's the right discipline to build into the company before scale makes it harder.</p>
+      <p class="text-[16px] leading-[1.65]">And because some of us came from Cado Security, we know what real incident response looks like. Maviv has documented playbooks for security incidents from day one — not because we expect to need them often, but because the time to write them is before you need them.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-16 pt-32 pb-36 bg-[var(--surface-alt)] text-center">
+    <p class="label">FOR PARTNERS</p>
+    <h2 class="serif text-[48px] leading-[1.1] tracking-tight max-w-[920px] mx-auto mt-6">Want the deeper detail?</h2>
+    <p class="text-[15px] text-[var(--ink-60)] leading-[1.6] max-w-[680px] mx-auto mt-6">This page is a summary. Sponsor banks, BaaS providers, and security-conscious partners can request our full compliance and security memo by email.</p>
+    <div class="flex items-center justify-center gap-3.5 mt-12">
+      <a href="mailto:partners@maviv.co" class="btn-primary">partners@maviv.co <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a href="/about.html" class="btn-outline">Read our story <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="px-16 pt-16 pb-10 bg-[var(--ink)] text-white">
+    <div class="flex justify-between items-start">
+      <div class="w-[380px]">
+        <a href="/" class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-[9px] bg-[var(--em)] flex items-center justify-center">
+            <svg width="16" height="16" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z"/></svg>
+          </div>
+          <span class="text-lg font-bold tracking-tight">Maviv</span>
+        </a>
+        <p class="text-[12px] text-white/50 mt-3.5 leading-[1.5]">A US digital bank for serious professionals.</p>
+      </div>
+      <div class="flex gap-16 text-[13px]">
+        <div class="w-[120px]">
+          <p class="text-[10px] font-bold tracking-wider text-white/40">COMPANY</p>
+          <ul class="space-y-3 mt-4">
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/about.html#team">Team</a></li>
+            <li><a href="mailto:hello@maviv.co">Contact</a></li>
+          </ul>
+        </div>
+        <div class="w-[140px]">
+          <p class="text-[10px] font-bold tracking-wider text-white/40">COMPLIANCE</p>
+          <ul class="space-y-3 mt-4">
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/terms.html">Terms of Service</a></li>
+            <li><a href="/security.html">Security</a></li>
+          </ul>
+        </div>
+        <div class="w-[140px]">
+          <p class="text-[10px] font-bold tracking-wider text-white/40">PARTNERS</p>
+          <ul class="space-y-3 mt-4">
+            <li><a href="mailto:partners@maviv.co">For sponsor banks</a></li>
+            <li><a href="mailto:partners@maviv.co">For BaaS providers</a></li>
+            <li><a href="mailto:press@maviv.co">Press inquiries</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <hr class="border-t border-white/10 mt-12" />
+    <div class="mt-8 space-y-3.5 text-[11px] text-white/50 leading-[1.6]">
+      <p>Maviv is a financial technology company, not a bank. Banking services and FDIC insurance will be provided through our partner bank, to be announced. Maviv is not currently offering banking services or accepting customer deposits.</p>
+      <p>Maviv is in private development. The product features described on this page are planned, not currently live. Maviv operates in the United States and serves US-based customers only.</p>
+    </div>
+    <div class="flex justify-between items-center mt-6 text-[11px] text-white/40">
+      <p>© 2026 Maviv, Inc. All rights reserved.</p>
+      <p>Made carefully · United States</p>
+    </div>
+  </footer>
+
+</body>
+</html>
